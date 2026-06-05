@@ -1,0 +1,129 @@
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    min-height: 100vh;
+    margin-bottom: 80px;
+    background: linear-gradient(135deg, #fff7ed, #fde68a);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3b2f2f;
+}
+
+.custom-navbar {
+    background: linear-gradient(90deg, #c2410c, #f59e0b);
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 1.4rem;
+    letter-spacing: 0.4px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin-right: 10px;
+    padding: 8px 15px !important;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+    .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.25);
+        transform: translateY(-2px);
+        text-decoration: none;
+    }
+
+.main-card {
+    background-color: #ffffff;
+    margin-top: 30px;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(120, 53, 15, 0.18);
+}
+
+h1, h2, h3 {
+    color: #9a3412;
+    font-weight: 700;
+}
+
+a {
+    color: #c2410c;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #7c2d12;
+        text-decoration: underline;
+    }
+
+.table {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+    .table thead {
+        background-color: #f97316;
+        color: white;
+    }
+
+    .table tbody tr:hover {
+        background-color: #fff7ed;
+    }
+
+.btn-primary,
+input[type="submit"] {
+    background-color: #ea580c;
+    border-color: #ea580c;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 500;
+}
+
+    .btn-primary:hover,
+    input[type="submit"]:hover {
+        background-color: #c2410c;
+        border-color: #c2410c;
+    }
+
+.form-control,
+.form-select {
+    border-radius: 14px;
+    border: 1px solid #fbbf24;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #ea580c;
+        box-shadow: 0 0 0 0.2rem rgba(234, 88, 12, 0.25);
+    }
+
+.custom-footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #7c2d12;
+    color: white;
+    padding: 16px 0;
+    font-size: 0.95rem;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #f59e0b;
+}

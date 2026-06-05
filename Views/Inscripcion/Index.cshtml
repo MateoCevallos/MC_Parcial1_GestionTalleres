@@ -1,0 +1,47 @@
+﻿@model IEnumerable<MC_Parcial1_GestionTalleres.Models.InscripcionModel>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Crear Nuevo</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Taller)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Participante)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.fecha_inscripcion)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Taller.nombre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Participante.apellido)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.fecha_inscripcion)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.InscripcionId">Editar</a> |
+                <a asp-action="Details" asp-route-id="@item.InscripcionId">Detalles</a> |
+                <a asp-action="Delete" asp-route-id="@item.InscripcionId">Eliminar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
